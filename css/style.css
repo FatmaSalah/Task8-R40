@@ -9,7 +9,7 @@ body {                                                                          
    font: normal bold 33px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
    text-transform: capitalize;
    text-align: center;
-   background-image:url(../Images/library.jpg) ;
+   background-image:url(../I/images/library.jpg) ;
    background-repeat: no-repeat;
    background-size:cover;
 }
@@ -46,14 +46,14 @@ body {                                                                          
    background-size:cover;
  }
  .con1{                                                                             /*Container1*/
-   background-image:url(../Images/age1.jpg) ;
+   background-image:url(../images/age1.jpg) ;
    flex-flow: row nowrap;
    justify-content: flex-end;
    align-items: flex-end;
 }
 
 .box1 ,.box2,.box3 {                                                               /*1st 3 boxes*/
-   background-image:url(../Images/b1.jpg) ;
+   background-image:url(../images/b1.jpg) ;
 }
 
  .box1:hover , .box2:hover ,.box3:hover{                                           /*Apply Scale*/
@@ -62,14 +62,14 @@ body {                                                                          
  }
  
  .con2{                                                                            /*Container2*/
-   background-image:url(../Images/age2.jpg) ;   
+   background-image:url(../images/age2.jpg) ;   
    flex-flow: column nowrap; 
    justify-content: flex-start;
    align-items:flex-end;
 }
 
 .box4,.box5,.box6{                                                                 /*2nd 3 boxes*/
-   background-image:url(../Images/b2.png) ;
+   background-image:url(../images/b2.png) ;
 }
 
  .box4:hover, .box5:hover, .box6:hover {                                            /*Apply Scale*/
@@ -79,7 +79,7 @@ body {                                                                          
  
 
  .con3{                                                                            /*Container3*/
-   background-image:url(../Images/age3.jpg) ;
+   background-image:url(../images/age3.jpg) ;
    flex-flow: row-reverse nowrap; 
    justify-content: center; 
    align-items: center;
@@ -88,19 +88,20 @@ body {                                                                          
 }
 
 .box7{                                                                              /*3rd 3 boxes*/
-   background-image:url(../Images/b3.jpg) ;
+   background-image:url(../images/b3.jpg) ;
    order: 2;
 }
 .box8{
-   background-image:url(../Images/b3.jpg) ;
+   background-image:url(../images/b3.jpg) ;
    order: 1;
 }
 .box9{
-   background-image:url(../Images/b3.jpg) ;
+   background-image:url(../images/b3.jpg) ;
    order: 3;
 }
  .box7:hover,.box8:hover,.box9:hover {   /*Apply Scale*/
    transform: scale(1.4);
    transition: 1s;
  }
+
  
